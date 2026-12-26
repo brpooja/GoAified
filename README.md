@@ -162,7 +162,7 @@ GoAified/
 ### 1. Clone the repository
 
 ```bash
-git clone <YOUR_GITHUB_REPOSITORY_URL>
+git clone https://github.com/brpooja/GoAified.git
 cd GoAified
 ```
 
